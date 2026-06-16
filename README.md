@@ -21,7 +21,7 @@ Production MCP (Model Context Protocol) server connecting an analytics SaaS to C
 
 Terminal-based MCP server unifying a full project's surface — Matomo codebase with three custom plugins, Laravel 11 enrichment API, Cloud MySQL, and Terraform-managed GCP infrastructure — under a single agent-addressable root. Foundation for the **ADLC (AI Development Lifecycle)** methodology I'm authoring: applying SDLC rigor (scope, design, build, review, integrate, retrospect) to agentic delivery while preserving senior-engineer judgment.
 
-#### 📊 Site Sonar — Matomo-Based B2B Analytics SaaS *(private — SEOptiks LLC, 2017–2026)*
+#### 📊 Site Sonar — Matomo-Based B2B Analytics SaaS *(private)*
 *Matomo · PHP/Laravel · Vue 3 · MySQL 5.7 · Google Cloud · Chargify · Stripe*
 
 Sole backend engineer for 9 years. Three custom Matomo plugins (visitor enrichment via Clearbit, Chargify-backed signup, subscription billing), 100+ tracked sites, millions of monthly pageviews, performance-tuned to absorb peak load without horizontal scaling.
